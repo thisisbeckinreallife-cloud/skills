@@ -142,6 +142,36 @@ async def test_webhook_rejects_empty_message(app_with_db):
 
 
 @pytest.mark.asyncio
+async def test_webhook_accepts_instagram_payload(app_with_db, tmp_db_path):
+    """Instagram payload no tiene whatsapp_phone, tiene ig_username."""
+    body = {
+        "subscriber_id": "ig_sub_xyz",
+        "first_name": "Lucia",
+        "ig_username": "lucia.travels",
+        "last_input_text": "Hola, te escribo por IG",
+        "entry_channel": "instagram",
+    }
+
+    async def fake_call(self, system_blocks, messages):
+        return "Hola Lucia, soy el asistente de Lara Lawn. ¿En qué te ayudo?\n[STAGE: cold]"
+
+    with patch("app.services.claude_client.ClaudeClient.call", new=fake_call):
+        r = await _post_webhook(app_with_db, body)
+
+    assert r.status_code == 200, r.text
+
+    import aiosqlite
+    async with aiosqlite.connect(tmp_db_path) as conn:
+        conn.row_factory = aiosqlite.Row
+        row = await (await conn.execute(
+            "SELECT entry_channel, custom_facts FROM leads WHERE id = ?", ("ig_sub_xyz",)
+        )).fetchone()
+
+    assert row["entry_channel"] == "instagram"
+    assert "lucia.travels" in row["custom_facts"]
+
+
+@pytest.mark.asyncio
 async def test_webhook_does_not_include_markers_in_user_text(app_with_db):
     body = {"subscriber_id": "sub_marker", "last_input_text": "hola"}
 

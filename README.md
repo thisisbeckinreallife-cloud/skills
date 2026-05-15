@@ -94,19 +94,32 @@ Tres archivos manejan toda la personalización del comportamiento del agente:
 
 ## Documentación
 
-- [`docs/manychat-setup.md`](docs/manychat-setup.md) — configurar el flow con External Request en ManyChat
-- [`docs/whatsapp-setup.md`](docs/whatsapp-setup.md) — conectar WhatsApp Business API a ManyChat
+**Para arrancar rápido (recomendado empezar por Instagram):**
+- [`docs/instagram-setup.md`](docs/instagram-setup.md) ⚡ — **vía más rápida**: IG funciona en plan gratis de ManyChat, sin número dedicado, sin verificación de negocio
+- [`docs/manychat-flow-template.md`](docs/manychat-flow-template.md) — body JSON, headers y mapping listos para copy-paste
+
+**Para WhatsApp (cuando estés contento con IG):**
+- [`docs/whatsapp-setup.md`](docs/whatsapp-setup.md) — conectar WhatsApp Business API a ManyChat (requiere ManyChat Pro + número dedicado)
+- [`docs/manychat-setup.md`](docs/manychat-setup.md) — flow ManyChat enfocado en WhatsApp
+
+**Operación:**
 - [`docs/prompt-customization.md`](docs/prompt-customization.md) — cómo editar el brief y los precios sin romper nada
 - [`docs/deployment-railway.md`](docs/deployment-railway.md) — desplegar en Railway paso a paso
 - [`docs/observability.md`](docs/observability.md) — queries SQL para métricas, conversión por etapa, objeciones frecuentes
 
-## Prerrequisitos para ir a producción
+## Prerrequisitos según canal
 
-- Cuenta **ManyChat Pro** (~$15/mes) — necesaria para WhatsApp y External Request.
-- **Número de teléfono dedicado** que NO esté registrado en WhatsApp normal ni Business app.
+**Instagram (vía rápida — empezar aquí):**
+- Cuenta de Instagram Business o Creator (gratis, se convierte en la app de IG).
+- Vinculada a una página de Facebook.
+- Cuenta **ManyChat free o Pro** (IG funciona en el free).
+- API key de Anthropic.
+- Cuenta Railway (o equivalente).
+
+**WhatsApp (paso 2, cuando ya validaste por IG):**
+- **ManyChat Pro** (~$15/mes) — el plan gratis NO incluye WhatsApp.
+- **Número telefónico dedicado** que NO esté registrado en WhatsApp normal ni Business app.
 - **Facebook Business Manager** verificado (obligatorio a partir de ~50 conversaciones/día).
-- **API key de Anthropic** (https://console.anthropic.com/settings/keys).
-- Cuenta **Railway** (o Fly.io/Render con cambios mínimos en `Dockerfile`).
 
 ## Modelos y costes
 

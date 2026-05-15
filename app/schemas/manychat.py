@@ -8,6 +8,10 @@ class ManyChatWebhookIn(BaseModel):
 
     Los campos custom_fields y tags vienen de ManyChat; se mapean dinámicamente
     en la configuración del bloque External Request.
+
+    El backend es agnóstico al canal: WhatsApp, Instagram, Messenger, Telegram, etc.
+    El campo `entry_channel` indica el origen para tracking; los campos específicos
+    de canal (whatsapp_phone, ig_username, ...) son todos opcionales.
     """
 
     model_config = ConfigDict(extra="allow")
@@ -16,6 +20,7 @@ class ManyChatWebhookIn(BaseModel):
     first_name: str | None = None
     last_name: str | None = None
     whatsapp_phone: str | None = None
+    ig_username: str | None = Field(None, description="Username de Instagram (canal IG)")
     last_input_text: str = Field(..., description="Último mensaje del usuario")
 
     funnel_stage: str | None = None
@@ -26,7 +31,9 @@ class ManyChatWebhookIn(BaseModel):
     custom_facts: str | None = None
 
     tags: list[str] = Field(default_factory=list)
-    entry_channel: str | None = "whatsapp"
+    entry_channel: str | None = Field(
+        None, description="Canal: whatsapp | instagram | messenger | telegram | webchat"
+    )
     entry_origin: str | None = None
 
 

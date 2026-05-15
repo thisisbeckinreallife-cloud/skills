@@ -76,7 +76,7 @@ async def upsert_lead(conn: aiosqlite.Connection, payload: dict[str, Any]) -> Le
                 payload.get("product_interest"),
                 payload.get("country"),
                 payload.get("profile_axis"),
-                payload.get("entry_channel", "whatsapp"),
+                payload.get("entry_channel"),
                 payload.get("entry_origin"),
             ),
         )
@@ -108,6 +108,10 @@ async def upsert_lead(conn: aiosqlite.Connection, payload: dict[str, Any]) -> Le
             ),
         )
     await conn.commit()
+
+    ig_username = payload.get("ig_username")
+    if ig_username:
+        await merge_custom_facts(conn, sub_id, {"ig_username": str(ig_username)})
 
     row = await (await conn.execute("SELECT * FROM leads WHERE id = ?", (sub_id,))).fetchone()
     return Lead.from_row(row)

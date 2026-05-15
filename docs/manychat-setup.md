@@ -1,4 +1,8 @@
-# Configurar el flow de ManyChat con External Request → Claude
+# Configurar el flow de ManyChat con External Request → Claude (WhatsApp)
+
+> **¿Quieres empezar más rápido por Instagram?** Mira [`instagram-setup.md`](instagram-setup.md). El backend es el mismo, IG es gratis en ManyChat y no requiere número dedicado ni verificación de negocio.
+>
+> Esta guía se enfoca en **WhatsApp**. Para una referencia rápida del body JSON y mapping, ve [`manychat-flow-template.md`](manychat-flow-template.md).
 
 Esta guía configura ManyChat para que **cada mensaje de WhatsApp** llame a nuestro backend (que ejecuta Claude) y use la respuesta para contestar al usuario.
 

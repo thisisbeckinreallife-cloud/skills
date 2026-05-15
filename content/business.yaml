@@ -1,0 +1,57 @@
+# Variables operativas del negocio. EDITAR ESTE ARCHIVO para cambiar links,
+# precios o contactos sin tener que tocar el brief.md.
+# Estas variables se interpolan automáticamente en brief.md vía {{key.subkey}}
+
+contact:
+  whatsapp_human: "+34 691 532 699"
+  telegram: "t.me/mujeresfeminineawakening"
+  instagram: "@laralawn"
+  email_soporte: "soporte@inneraxisinstitute.com"
+
+links:
+  # IMPORTANTE: rellenar con los links reales de Stripe / la plataforma de checkout
+  libro_1_checkout: "https://reprogramacionsubconsciente.es/libro"
+  libro_2_checkout: "https://laralawn.com/arkwright"
+  diagnostico_checkout: "https://reprogramacionsubconsciente.es/diagnostico"
+  shift_checkout: "https://reprogramacionsubconsciente.es/the-shift"
+  shift_checkout_no_coupon: "https://reprogramacionsubconsciente.es/the-shift?nc=1"
+  recode_checkout: "https://reprogramacionsubconsciente.es/recode"
+  facilitadores: "https://inneraxisinstitute.com/facilitadores"
+
+prices:
+  diagnostico_eur: 127
+  shift_full_eur: 1997
+  shift_coupon_single_eur: 787
+  shift_coupon_3x_eur: 333
+  shift_coupon_3x_total_eur: 999
+  shift_coupon_12x_eur: 92
+  shift_coupon_12x_total_eur: 1104
+  recode_eur: 27
+  recode_full_eur: 117
+
+coupon:
+  window_hours: 24
+  reactivation_limit: 1
+
+defaults:
+  language: "es-neutro"
+  market_default: "ES"
+  fallback_human_handoff_message: "Voy a ponerte en contacto con una persona del equipo para que te ayude con esto. Te escribirán por aquí mismo en cuanto puedan."
+
+claude:
+  default_model: "claude-sonnet-4-6"
+  summarizer_model: "claude-haiku-4-5"
+  max_tokens: 500
+  timeout_seconds: 8.0
+  max_retries: 1
+
+conversation:
+  max_turns_verbatim: 15
+  summarize_threshold: 20
+
+rate_limit:
+  messages_per_minute: 8
+
+whatsapp:
+  message_chunk_max_chars: 1024
+  max_chunks_per_response: 3

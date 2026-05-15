@@ -1,0 +1,65 @@
+# Testimonios reales publicados — citables verbatim por el agente.
+# NUNCA inventar testimonios. Solo usar los de este archivo.
+# Estructura: cada item tiene categoría, quote, autor, edad (si pública), localización (si pública)
+
+velocidad_resultados:
+  - quote: "En 7 semanas conseguí resultados que no había conseguido en 27 años de terapia. Ojalá hubiera encontrado esto antes."
+    author: "Sonia"
+    age: 42
+  - quote: "Desde la primera escucha del RSB sentí algo diferente. No es motivación. Es algo que pasa en tu cuerpo sin que tengas que hacer nada."
+    author: "Marta"
+    age: 34
+
+terapia_no_funciono:
+  - quote: "Llevaba 6 años en terapia gastando 120-150€ al mes. Con The Shift noté resultados mucho más rápido. Sané mi herida de rechazo y dejé las pastillas para dormir."
+    author: "Helena"
+  - quote: "Los tests me mostraron cosas de mí que ni 5 años de psicólogo habían identificado. Fue como encender la luz en una habitación oscura."
+    author: "Carmen"
+    age: 41
+  - quote: "En 25 minutos descubrí lo que 8 años de terapia no me habían dicho. Mi informe me ayudó a entender por qué nada me funcionaba: tengo TDAH no diagnosticado y un patrón de hipervigilancia. Cambió todo."
+    author: "María L."
+    age: 42
+    location: "Madrid"
+  - quote: "Llevaba 12 años en terapia. El Diagnóstico Inneraxis me dio en 25 minutos un mapa que ningún profesional me había dado."
+    author: "Patricia G."
+    age: 51
+    location: "Ciudad de México"
+
+crecimiento_economico:
+  - quote: "Por primera vez en mi vida fui capaz de sostener abundancia económica. Pasé de generar 2.000€ como tope a +6.000€ recurrentes con mi negocio en solo 2 meses."
+    author: "Alejandra"
+  - quote: "Dejé de sabotearme y cosas que siempre me proponía como comer sano o ir al gimnasio se volvieron fáciles. Superé mis bloqueos con el dinero y ahora me siento abundante."
+    author: "Naomí"
+
+medicacion_salud:
+  - quote: "Conseguí dejar la medicación para dormir y el dolor de la pierna desapareció por completo."
+    author: "Maite"
+  - quote: "Tenía dolor crónico autoinmune desde hace años. El diagnóstico explicó por qué: era somatización por trauma no procesado. Ningún médico me lo había dicho."
+    author: "Lucía M."
+    age: 45
+    location: "Valencia"
+
+relaciones:
+  - quote: "Conseguí conectar con mi femenino, dejar de estar en supervivencia y le di la vuelta a mi relación después de 9 años con los roles invertidos."
+    author: "Natalia"
+
+metodo_general:
+  - quote: "The Shift me ayudó a entender de dónde venían mis patrones y a cambiarlos desde la raíz."
+    author: "Alexandra"
+  - quote: "Descubrí que lo que me frenaba no era falta de voluntad, sino programaciones inconscientes que pude reprogramar."
+    author: "Malva"
+  - quote: "El método Inneraxis me dio herramientas que ninguna terapia convencional me había dado antes."
+    author: "Marian"
+  - quote: "Estoy alucinada con esta herramienta. Los cambios que he notado en tan poco tiempo son increíbles."
+    author: "Marta"
+  - quote: "Trabajar con Lara fue un antes y un después en mi vida. Me transformó por completo."
+    author: "Tania"
+
+recode_a_shift:
+  - quote: "Entré en Recode pensando que era otro curso más. A las 2 horas de clase ya estaba buscando cómo entrar en The Shift."
+    author: "Inés"
+    age: 29
+  - quote: "Pensé que era ansiedad. Era TDAH no diagnosticado con perspectiva de género. El informe me cambió la perspectiva entera de mi vida."
+    author: "Carolina R."
+    age: 38
+    location: "Barcelona"

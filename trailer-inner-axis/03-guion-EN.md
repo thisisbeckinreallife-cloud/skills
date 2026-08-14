@@ -24,11 +24,11 @@
 | 12 | 39.0–43.8 | "The pattern finally switches off. You stop fighting yourself." | *A change that finally holds.* |
 | 13 | 43.8–47.4 | "There's an angle like that for every wound." | *There's an angle for every wound.* |
 | 14 | 47.4–52.4 | "Who you really are, beneath what you learned to be." | *Who you are, beneath what you learned.* → lockup **INNER AXIS · Lara Lawn** |
-| 15 | 52.4–60.0 | "Inner Axis, by Lara Lawn. Now available in ebook, audiobook and print." | *Now available: ebook, audiobook and print* |
+| 15 | 52.4–60.0 | "Inner Axis, by Lara Lawn. Now available in ebook, audiobook and paperback." | *Now available: ebook, audiobook and paperback* |
 
-**CTA:** "Now available in ebook, audiobook and print."
+**CTA:** "Now available in ebook, audiobook and paperback."
 
-> **Production note (print format):** the ES master says «libro físico» (binding-neutral) and the end-card still-life shows a hardcover. "Print" keeps copy and picture consistent whatever the final edition is. Once the physical edition is confirmed, you may swap "print" for "paperback" or "hardcover" in VO, overlay and CTA — nothing else changes.
+> **Format (confirmed):** the published edition on Amazon is paperback + ebook + audiobook. The ES master keeps «libro físico» (natural Spanish for the required brief line); the EN copy names the real binding, and the end-card still-life shows a paperback.
 
 ## VO direction
 
